@@ -47,6 +47,7 @@ dotnet run --project src/VacationManager
 | 1. Изисквания | [Изисквания](docs/vacation-manager/01-requirements/requirements.md), [интервю с клиента](docs/vacation-manager/01-requirements/client-interview.md) |
 | 2. Планиране | [Беклог и спринтове](docs/vacation-manager/02-planning/backlog.md), [CSV за дъската](docs/vacation-manager/02-planning/board.csv) |
 | 3. Дизайн | [Избор на технологии](docs/vacation-manager/03-design/technology-selection.md), [архитектура и диаграми](docs/vacation-manager/03-design/architecture.md), [архитектурни решения (ADR)](docs/vacation-manager/03-design/adr/) |
+| Спринт 1 · Урок 32 | [Дневна среща](docs/sprint1/daily-log.md), [дъска](docs/sprint1/board.md), [burndown](docs/sprint1/burndown.md), [рискове](docs/risks.md), [решение за обхвата](docs/sprint1/scope.md) |
 
 ## Самостоятелни учебни задачи
 
