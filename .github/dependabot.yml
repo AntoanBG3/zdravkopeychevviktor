@@ -1,0 +1,18 @@
+# One monthly update PR. Security fixes open a PR as soon as there is an alert. The repository has no CI, so build the
+# project before merging one.
+version: 2
+updates:
+  - package-ecosystem: nuget
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      nuget:
+        patterns: ['*']
+    open-pull-requests-limit: 3
+    ignore:
+      # Stay on .NET 10 (LTS). Moving to a new .NET is its own change.
+      - dependency-name: 'Microsoft.EntityFrameworkCore*'
+        versions: ['>= 11']
